@@ -1,0 +1,48 @@
+{
+  "telegram_token": "",
+  "telegram_token_file": "/data/data/com.termux/files/home/telegramtoken.txt",
+  "active_profile": "cloud",
+  "profiles": {
+    "local": {
+      "provider": "openai_compat",
+      "base_url": "http://localhost:11434",
+      "api_key": "",
+      "model": "qwen2.5-coder:3b",
+      "max_tokens": 2048,
+      "temperature": 0.1,
+      "timeout": 180,
+      "max_retries": 3,
+      "retry_delay": 2.0
+    },
+    "cloud": {
+      "provider": "openai_compat",
+      "base_url": "https://openrouter.ai/api",
+      "api_key_file": "/data/data/com.termux/files/home/openroutertoken.txt",
+      "api_key": "",
+      "model": "deepseek/deepseek-v4-flash:free",
+      "max_tokens": 2048,
+      "temperature": 0.1,
+      "timeout": 30,
+      "max_retries": 3,
+      "retry_delay": 2.0,
+      "fallback_models": [
+        "meta-llama/llama-3.3-70b-instruct:free",
+        "baidu/cobuddy:free",
+        "poolside/laguna-m.1:free",
+        "poolside/laguna-xs.2:free"
+      ]
+    }
+  },
+  "workspace_dir": "workspace",
+  "db_path": "memory/agent.db",
+  "log_dir": "logs",
+  "log_level": "INFO",
+  "default_timeout": 30,
+  "max_output_bytes": 524288,
+  "default_max_retries": 3,
+  "max_loop_memory": 20,
+  "session_ttl_s": 3600,
+  "max_sessions": 100,
+  "retention_days": 7,
+  "max_conv_turns": 10
+}
